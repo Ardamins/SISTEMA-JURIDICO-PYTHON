@@ -1,0 +1,89 @@
+# ---------- ENTORNOS VIRTUALES ----------
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ---------- PYTHON ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ---------- PYINSTALLER ----------
+*.spec.bak
+build/
+dist/
+*.manifest
+*.toc
+
+# ---------- BASE DE DATOS Y DATOS DEL USUARIO ----------
+datos/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# ---------- ARCHIVOS ADJUNTOS (documentos del despacho) ----------
+documentos/
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.xls
+# (excepto si quieres conservar plantillas, en ese caso descomenta:)
+# !plantillas/*.docx
+
+# ---------- CONFIGURACIÓN PERSONAL ----------
+*.log
+*.ini
+*.cfg
+*.conf
+.env
+.env.local
+.env.*.local
+config.json
+
+# ---------- EDITORES ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- CACHÉ Y TEMPORALES ----------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# ---------- EXCEPCIONES (archivos que SÍ quieres subir) ----------
+!requirements.txt
+!README.md
+!LICENSE

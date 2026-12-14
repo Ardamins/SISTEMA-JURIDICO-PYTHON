@@ -1,0 +1,15 @@
+# Dependencias base (incluidas con Python)
+# tkinter    → incluido con Python en Windows
+# sqlite3    → incluido con Python
+# hashlib    → incluido con Python
+# datetime   → incluido con Python
+# shutil     → incluido con Python
+# os         → incluido con Python
+# sys        → incluido con Python
+
+# Dependencias adicionales (opcionales)
+openpyxl>=3.1.0
+reportlab>=4.0.0
+
+# Para empaquetar a .exe
+pyinstaller>=6.0.0
